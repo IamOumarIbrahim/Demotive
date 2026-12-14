@@ -14,11 +14,11 @@
 
 ## What it does
 
-- **Automated window recording:** Plays your scripted walkthrough and captures the application window without moving your physical mouse or keyboard.
-- **Cinematic camera control:** Zooms smoothly onto active widgets with eased pans during key interactions.
-- **Synthetic cursor overlays:** Renders animated pointer movement, click ripples, and file drag interactions directly onto the video.
-- **Dynamic pacing and captions:** Displays numbered step captions and accelerates through waiting steps with fast-forward indicators.
-- **Dual format export:** Produces full high-definition 1080p MP4 videos alongside lightweight GIF previews for project documentation.
+- **Automated window recording:** Captures scripted walkthroughs without physical input.
+- **Cinematic camera control:** Zooms and pans smoothly onto active widgets.
+- **Synthetic cursor overlays:** Renders pointer movement, click ripples, and drags.
+- **Dynamic pacing and captions:** Accelerates waiting and displays step captions.
+- **Dual format export:** Produces 1080p MP4 videos and GIF previews.
 
 ## Quick start
 
